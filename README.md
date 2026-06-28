@@ -3,6 +3,7 @@
 # Most Popular Aluminium Window Colours This Year
 
 Choosing the right **aluminium window colours** can completely transform the appearance of your home, office, or commercial property. While window design and glass selection are important, colour often plays the biggest role in creating a modern, elegant, and visually appealing exterior. Today, homeowners and business owners are paying more attention to aluminium window colours because they want window systems that not only perform well but also enhance the overall architectural style of their property.
+<img width="1536" height="1024" alt="Alkausar store windows" src="https://github.com/user-attachments/assets/697427fe-03ae-4c16-8112-9453c161bd3f" />
 
 Over the past few years, the demand for stylish aluminium windows has increased significantly. Modern construction trends now focus on clean lines, contemporary aesthetics, and durable finishes that can withstand changing weather conditions. As a result, aluminium window colours have evolved far beyond traditional silver finishes. Property owners now have access to a wide range of colour options that suit modern homes, commercial buildings, retail outlets, offices, restaurants, and luxury developments.
 
